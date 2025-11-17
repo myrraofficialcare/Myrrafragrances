@@ -1,0 +1,31 @@
+
+body {
+  margin:0;
+  font-family: 'Cinzel', serif;
+  background:black;
+  color:white;
+}
+header {
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+  background:#2b0000;
+}
+.logo { font-size:32px; font-weight:700; }
+nav a {
+  margin-left:15px;
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+}
+.hero {
+  padding:100px 20px;
+  text-align:center;
+  background:#400000;
+}
+.placeholder { padding:40px; }
+footer {
+  padding:20px;
+  background:#2b0000;
+  text-align:center;
+}
